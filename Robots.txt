@@ -1,0 +1,3 @@
+User-agent:*
+Allow : /
+Sitemap : https://khanschool.kesug.com/sitemap.xml
